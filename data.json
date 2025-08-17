@@ -1,0 +1,312 @@
+[
+    {
+        "date": "০১",
+        "sehri_end": "৫:১২ am",
+        "fajr_start": "৫:১৮ am",
+        "sunrise": "৬:৩৭ am",
+        "dhuhr": "১২:০২ pm",
+        "asr": "৩:৪৩ pm",
+        "maghrib_iftar": "৫:২৪ pm",
+        "isha": "৬:৪২ pm"
+    },
+    {
+        "date": "০২",
+        "sehri_end": "৫:১২ am",
+        "fajr_start": "৫:১৮ am",
+        "sunrise": "৬:৩৭ am",
+        "dhuhr": "১২:০২ pm",
+        "asr": "৩:৪৩ pm",
+        "maghrib_iftar": "৫:২৪ pm",
+        "isha": "৬:৪২ pm"
+    },
+    {
+        "date": "০৩",
+        "sehri_end": "৫:১২ am",
+        "fajr_start": "৫:১৮ am",
+        "sunrise": "৬:৩৭ am",
+        "dhuhr": "১২:০২ pm",
+        "asr": "৩:৪৪ pm",
+        "maghrib_iftar": "৫:২৫ pm",
+        "isha": "৬:৪৩ pm"
+    },
+    {
+        "date": "০৪",
+        "sehri_end": "৫:১৩ am",
+        "fajr_start": "৫:১৯ am",
+        "sunrise": "৬:৩৭ am",
+        "dhuhr": "১২:০৩ pm",
+        "asr": "৩:৪৫ pm",
+        "maghrib_iftar": "৫:২৫ pm",
+        "isha": "৬:৪৩ pm"
+    },
+    {
+        "date": "০৫",
+        "sehri_end": "৫:১৩ am",
+        "fajr_start": "৫:১৯ am",
+        "sunrise": "৬:৩৭ am",
+        "dhuhr": "১২:০৩ pm",
+        "asr": "৩:৪৬ pm",
+        "maghrib_iftar": "৫:২৬ pm",
+        "isha": "৬:৪৪ pm"
+    },
+    {
+        "date": "০৬",
+        "sehri_end": "৫:১৪ am",
+        "fajr_start": "৫:২০ am",
+        "sunrise": "৬:৩৮ am",
+        "dhuhr": "১২:০৪ pm",
+        "asr": "৩:৪৭ pm",
+        "maghrib_iftar": "৫:২৭ pm",
+        "isha": "৬:৪৫ pm"
+    },
+    {
+        "date": "০৭",
+        "sehri_end": "৫:১৪ am",
+        "fajr_start": "৫:২০ am",
+        "sunrise": "৬:৩৮ am",
+        "dhuhr": "১২:০৪ pm",
+        "asr": "৩:৪৭ pm",
+        "maghrib_iftar": "৫:২৭ pm",
+        "isha": "৬:৪৫ pm"
+    },
+    {
+        "date": "০৮",
+        "sehri_end": "৫:১৪ am",
+        "fajr_start": "৫:২০ am",
+        "sunrise": "৬:৩৮ am",
+        "dhuhr": "১২:০৪ pm",
+        "asr": "৩:৪৮ pm",
+        "maghrib_iftar": "৫:২৮ pm",
+        "isha": "৬:৪৬ pm"
+    },
+    {
+        "date": "০৯",
+        "sehri_end": "৫:১৫ am",
+        "fajr_start": "৫:২১ am",
+        "sunrise": "৬:৩৮ am",
+        "dhuhr": "১২:০৫ pm",
+        "asr": "৩:৪৯ pm",
+        "maghrib_iftar": "৫:২৮ pm",
+        "isha": "৬:৪৬ pm"
+    },
+    {
+        "date": "১০",
+        "sehri_end": "৫:১৫ am",
+        "fajr_start": "৫:২১ am",
+        "sunrise": "৬:৩৮ am",
+        "dhuhr": "১২:০৫ pm",
+        "asr": "৩:৫০ pm",
+        "maghrib_iftar": "৫:২৯ pm",
+        "isha": "৬:৪৭ pm"
+    },
+    {
+        "date": "১১",
+        "sehri_end": "৫:১৬ am",
+        "fajr_start": "৫:২২ am",
+        "sunrise": "৬:৩৯ am",
+        "dhuhr": "১২:০৬ pm",
+        "asr": "৩:৫১ pm",
+        "maghrib_iftar": "৫:৩০ pm",
+        "isha": "৬:৪৮ pm"
+    },
+    {
+        "date": "১২",
+        "sehri_end": "৫:১৬ am",
+        "fajr_start": "৫:২২ am",
+        "sunrise": "৬:৩৯ am",
+        "dhuhr": "১২:০৬ pm",
+        "asr": "৩:৫১ pm",
+        "maghrib_iftar": "৫:৩০ pm",
+        "isha": "৬:৪৮ pm"
+    },
+    {
+        "date": "১৩",
+        "sehri_end": "৫:১৬ am",
+        "fajr_start": "৫:২২ am",
+        "sunrise": "৬:৩৯ am",
+        "dhuhr": "১২:০৬ pm",
+        "asr": "৩:৫২ pm",
+        "maghrib_iftar": "৫:৩১ pm",
+        "isha": "৬:৪৯ pm"
+    },
+    {
+        "date": "১৪",
+        "sehri_end": "৫:১৬ am",
+        "fajr_start": "৫:২২ am",
+        "sunrise": "৬:৩৯ am",
+        "dhuhr": "১২:০৭ pm",
+        "asr": "৩:৫৩ pm",
+        "maghrib_iftar": "৫:৩২ pm",
+        "isha": "৬:৪৯ pm"
+    },
+    {
+        "date": "১৫",
+        "sehri_end": "৫:১৬ am",
+        "fajr_start": "৫:২২ am",
+        "sunrise": "৬:৩৯ am",
+        "dhuhr": "১২:০৭ pm",
+        "asr": "৩:৫৩ pm",
+        "maghrib_iftar": "৫:৩২ pm",
+        "isha": "৬:৫০ pm"
+    },
+    {
+        "date": "১৬",
+        "sehri_end": "৫:১৬ am",
+        "fajr_start": "৫:২২ am",
+        "sunrise": "৬:৩৯ am",
+        "dhuhr": "১২:০৮ pm",
+        "asr": "৩:৫৪ pm",
+        "maghrib_iftar": "৫:৩৩ pm",
+        "isha": "৬:৫১ pm"
+    },
+    {
+        "date": "১৭",
+        "sehri_end": "৫:১৬ am",
+        "fajr_start": "৫:২২ am",
+        "sunrise": "৬:৩৯ am",
+        "dhuhr": "১২:০৯ pm",
+        "asr": "৩:৫৫ pm",
+        "maghrib_iftar": "৫:৩৪ pm",
+        "isha": "৬:৫১ pm"
+    },
+    {
+        "date": "১৮",
+        "sehri_end": "৫:১৬ am",
+        "fajr_start": "৫:২২ am",
+        "sunrise": "৬:৩৯ am",
+        "dhuhr": "১২:০৯ pm",
+        "asr": "৩:৫৫ pm",
+        "maghrib_iftar": "৫:৩৫ pm",
+        "isha": "৬:৫২ pm"
+    },
+    {
+        "date": "১৯",
+        "sehri_end": "৫:১৫ am",
+        "fajr_start": "৫:২১ am",
+        "sunrise": "৬:৩৮ am",
+        "dhuhr": "১২:০৯ pm",
+        "asr": "৩:৫৬ pm",
+        "maghrib_iftar": "৫:৩৫ pm",
+        "isha": "৬:৫২ pm"
+    },
+    {
+        "date": "২০",
+        "sehri_end": "৫:১৫ am",
+        "fajr_start": "৫:২১ am",
+        "sunrise": "৬:৩৮ am",
+        "dhuhr": "১২:০৯ pm",
+        "asr": "৩:৫৭ pm",
+        "maghrib_iftar": "৫:৩৬ pm",
+        "isha": "৬:৫৩ pm"
+    },
+    {
+        "date": "২১",
+        "sehri_end": "৫:১৫ am",
+        "fajr_start": "৫:২১ am",
+        "sunrise": "৬:৩৮ am",
+        "dhuhr": "১২:০৯ pm",
+        "asr": "৩:৫৭ pm",
+        "maghrib_iftar": "৫:৩৭ pm",
+        "isha": "৬:৫৪ pm"
+    },
+    {
+        "date": "২২",
+        "sehri_end": "৫:১৫ am",
+        "fajr_start": "৫:২১ am",
+        "sunrise": "৬:৩৭ am",
+        "dhuhr": "১২:০৯ pm",
+        "asr": "৩:৫৮ pm",
+        "maghrib_iftar": "৫:৩৮ pm",
+        "isha": "৬:৫৪ pm"
+    },
+    {
+        "date": "২৩",
+        "sehri_end": "৫:১৫ am",
+        "fajr_start": "৫:২১ am",
+        "sunrise": "৬:৩৭ am",
+        "dhuhr": "১২:০৯ pm",
+        "asr": "৩:৫৯ pm",
+        "maghrib_iftar": "৫:৩৯ pm",
+        "isha": "৬:৫৫ pm"
+    },
+    {
+        "date": "২৪",
+        "sehri_end": "৫:১৫ am",
+        "fajr_start": "৫:২১ am",
+        "sunrise": "৬:৩৭ am",
+        "dhuhr": "১২:১০ pm",
+        "asr": "৪:০০ pm",
+        "maghrib_iftar": "৫:৪০ pm",
+        "isha": "৬:৫৬ pm"
+    },
+    {
+        "date": "২৫",
+        "sehri_end": "৫:১৪ am",
+        "fajr_start": "৫:২০ am",
+        "sunrise": "৬:৩৬ am",
+        "dhuhr": "১২:১০ pm",
+        "asr": "৪:০০ pm",
+        "maghrib_iftar": "৫:৪০ pm",
+        "isha": "৬:৫৬ pm"
+    },
+    {
+        "date": "২৬",
+        "sehri_end": "৫:১৪ am",
+        "fajr_start": "৫:২০ am",
+        "sunrise": "৬:৩৬ am",
+        "dhuhr": "১২:১০ pm",
+        "asr": "৪:০১ pm",
+        "maghrib_iftar": "৫:৪১ pm",
+        "isha": "৬:৫৭ pm"
+    },
+    {
+        "date": "২৭",
+        "sehri_end": "৫:১৪ am",
+        "fajr_start": "৫:২০ am",
+        "sunrise": "৬:৩৬ am",
+        "dhuhr": "১২:১১ pm",
+        "asr": "৪:০১ pm",
+        "maghrib_iftar": "৫:৪১ pm",
+        "isha": "৬:৫৭ pm"
+    },
+    {
+        "date": "২৮",
+        "sehri_end": "৫:১৪ am",
+        "fajr_start": "৫:২০ am",
+        "sunrise": "৬:৩৬ am",
+        "dhuhr": "১২:১১ pm",
+        "asr": "৪:০২ pm",
+        "maghrib_iftar": "৫:৪২ pm",
+        "isha": "৬:৫৮ pm"
+    },
+    {
+        "date": "২৯",
+        "sehri_end": "৫:১৪ am",
+        "fajr_start": "৫:২০ am",
+        "sunrise": "৬:৩৬ am",
+        "dhuhr": "১২:১১ pm",
+        "asr": "৪:০৩ pm",
+        "maghrib_iftar": "৫:৪৩ pm",
+        "isha": "৬:৫৯ pm"
+    },
+    {
+        "date": "৩০",
+        "sehri_end": "৫:১৪ am",
+        "fajr_start": "৫:২০ am",
+        "sunrise": "৬:৩৬ am",
+        "dhuhr": "১২:১১ pm",
+        "asr": "৪:০৩ pm",
+        "maghrib_iftar": "৫:৪৩ pm",
+        "isha": "৬:৫৯ pm"
+    },
+    {
+        "date": "৩১",
+        "sehri_end": "৫:১৪ am",
+        "fajr_start": "৫:২০ am",
+        "sunrise": "৬:৩৬ am",
+        "dhuhr": "১২:১২ pm",
+        "asr": "৪:০৪ pm",
+        "maghrib_iftar": "৫:৪৪ pm",
+        "isha": "৭:০০ pm"
+    }
+]
